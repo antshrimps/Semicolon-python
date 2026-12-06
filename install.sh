@@ -4,12 +4,12 @@ echo if you are not on a debian based distro change the install in install.sh
 
 sudo apt-get install python3-rich
 
-echo making $HOME/.semicolon-python
-sudo mkdir -p $HOME/.semicolon-python/
-echo copying scripts to $HOME/.semicolon-python
-sudo cp terminal.py $HOME/.semicolon-python/
+echo making ~/.semicolon-python
+sudo mkdir -p ~/.semicolon-python/
+echo copying scripts to ~/.semicolon-python
+sudo cp terminal.py ~/.semicolon-python/
 
-sudo cp rm-semicolon.py $HOME/.semicolon-python/
+sudo cp rm-semicolon.py ~/.semicolon-python/
 echo readying executable
 sudo chmod a+x python4
 echo moving executable to /bin
