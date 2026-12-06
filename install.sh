@@ -1,5 +1,6 @@
 #!/bin/sh
 
+echo warning: do not run this script as root
 echo if you are not on a debian based distro change the install in install.sh
 
 sudo apt-get install python3-rich
